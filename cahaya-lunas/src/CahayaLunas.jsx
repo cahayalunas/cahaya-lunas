@@ -3,6 +3,21 @@
 // ║        Versi 3.0 Final — Single Source of Truth             ║
 // ╚══════════════════════════════════════════════════════════════╝
 
+import { useState, useEffect, useRef, useCallback } from "react";
+import {
+  Home, Wallet, Zap, BookOpen, User,
+  Check, Plus, Trash2, Copy, CheckCircle,
+  Star, Moon, Sun, Sparkles,
+  MessageCircle, FileText, Shield,
+  Play, Pause, Download,
+  RefreshCw, TrendingUp, Award, Flame,
+  BarChart2, ChevronDown, X,
+  AlertCircle, PhoneCall, Edit3,
+  Heart, LogIn, LogOut, BrainCircuit,
+  Lock, Clock, Wifi, Send, Eye, EyeOff,
+  Volume2, ChevronRight, Loader,
+} from "lucide-react";
+
 // ── KONFIGURASI (ADMIN ISI SEBELUM DEPLOY) ─────────────────────
 const SHEETS_API_URL = "https://script.google.com/macros/s/AKfycbw4PabHJN_oOT50k-7C3HH-fsDHXaOe3hfs05ZIIGCqgcTs7_nhBfHZ3qEKf9STKfc_aw/exec"; // URL dari Google Apps Script Web App
 const COACH_CHAT_URL = "https://"; // URL Personal Coach AI
@@ -18,21 +33,6 @@ const DONASI_CONFIG = {
 
 const WA_ADMIN = "6281234567890";
 // ────────────────────────────────────────────────────────────────
-
-import { useState, useEffect, useRef, useCallback } from "react";
-import {
-  Home, Wallet, Zap, BookOpen, User,
-  Check, Plus, Trash2, Copy, CheckCircle,
-  Star, Moon, Sun, Sparkles,
-  MessageCircle, FileText, Shield,
-  Play, Pause, Download,
-  RefreshCw, TrendingUp, Award, Flame,
-  BarChart2, ChevronDown, X,
-  AlertCircle, PhoneCall, Edit3,
-  Heart, LogIn, LogOut, BrainCircuit,
-  Lock, Clock, Wifi, Send, Eye, EyeOff,
-  Volume2, ChevronRight, Loader,
-} from "lucide-react";
 
 // ── localStorage Helper ─────────────────────────────────────────
 const ls = {
